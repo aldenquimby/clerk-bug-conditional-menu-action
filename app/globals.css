@@ -58,3 +58,15 @@
     rgba(0, 0, 0, 0) 100%
   );
 }
+
+.button {
+  cursor: pointer;
+  border: 1px solid black;
+  padding: 5px;
+  margin: 10px;
+}
+
+.button:active {
+  background-color: var(--color-primary-600);
+}
+

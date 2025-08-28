@@ -1,5 +1,5 @@
+import { UserButtonWithConditionalAction } from "@/app/dashboard/user-button-with-conditional-action";
 import { UserDetails } from "../components/user-details";
-import { UserButton } from "@clerk/nextjs";
 import { auth } from "@clerk/nextjs/server";
 import { CodeSwitcher } from "../components/code-switcher";
 import { LearnMore } from "../_template/components/learn-more";
@@ -47,13 +47,7 @@ export default async function DashboardPage() {
                 </Link>
               </div>
               <div className="flex items-center gap-2">
-                <UserButton
-                  appearance={{
-                    elements: {
-                      userButtonAvatarBox: "size-8",
-                    },
-                  }}
-                />
+                <UserButtonWithConditionalAction />
               </div>
             </header>
             <UserDetails />
